@@ -52,7 +52,7 @@ students = {
 }
 
 # Access nested data
-print(students["alice"]["grade"])  # "A"
+print(students["alice"]["grade"])  # "A" grade
 
 # Different ways to create
 scores = dict(math=95, english=87, science=92)
